@@ -1,0 +1,9 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="kursovaya2._0.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="DbConnectionString" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">Host=localhost;Port=5433;Username=postgres;Password=080806080806;Database=kurs</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
